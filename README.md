@@ -110,11 +110,11 @@ JD Text   → Skill Extraction → ATS Scoring    → Cosine Similarity
 
 ### ATS Score Criteria (6 checks)
 1. ✅ Keyword match ≥ 50% of JD skills
-2. ✅ Relevant experience (≥ 2 years detected)
-3. ✅ Contact info present (email/phone/LinkedIn)
-4. ✅ Education section detected
-5. ✅ Proper resume sections (Skills, Experience, etc.)
-6. ✅ Optimal length (80–800 words)
+2. ✅ Relevant experience (≥ 2 years detected,IR HAVE FRESHER-MODE ALSO)
+4. ✅ Contact info present (email/phone/LinkedIn)
+5. ✅ Education section detected
+6. ✅ Proper resume sections (Skills, Experience, etc.)
+7. ✅ Optimal length (80–800 words)
 
 ---
 
